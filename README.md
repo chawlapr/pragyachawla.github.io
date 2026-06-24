@@ -30,19 +30,20 @@ Product Managers, engineering leads, and operations teams spend hours manually t
 ---
 
 ### 🏗️ Proposed Technical Architecture (Low-Code MVP)
-[User Chat Input (Gradio / Bubble UI)]
-│
-▼
+```text
+[User Chat Input (Gradio / Bubble)]
+               │
+               ▼
 [Workflow Automation Engine (Make.com / Flowise)]
-│
-├───> 1. Fetch Existing Backlog (Airtable API)
-├───> 2. Run LLM Semantic Match (OpenAI API)
-│
-▼
-[Decision Engine: Create New Row OR Append Existing Row]
-│
-▼
-[Centralized Product Backlog]
+               │
+               ├───> 1. Fetch Existing Backlog (Airtable API)
+               └───> 2. Run LLM Semantic Match (OpenAI API)
+               │
+               ▼
+[Decision Engine: Create New Row OR Append/Update Row]
+               │
+               ▼
+   [Centralized Product Backlog]
 
 
 #### Data Strategy & Edge Cases
