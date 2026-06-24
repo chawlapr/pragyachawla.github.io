@@ -44,8 +44,7 @@ Product Managers, engineering leads, and operations teams spend hours manually t
                │
                ▼
    [Centralized Product Backlog]
-
-
+```
 #### Data Strategy & Edge Cases
 *   **Cold Start Problem:** When the backlog database is completely empty, the similarity threshold is bypassed, and the first item establishes the root baseline.
 *   **Ambiguity Management (The "Fix it" Loop):** If a user submits a vague prompt (e.g., *"The app button is broken"*), the LLM flags the response confidence score as low ($< 0.4$) and prompts the chatbot frontend to trigger a clarifying question: *"Which specific button or page are you referencing?"*
